@@ -1,0 +1,20 @@
+work flow ===--->>>
+
+1.collect the news data and dataset
+2.performing data preprocessing 
+3.after preprocessing we have to do train test and split the data
+4.for this project we will use Logistic regression model for the data set because it is a binary classification
+5.we have to train the logistic model with some data 
+6.we will perform testing on the model with some new unknown data 
+
+
+code inwords meaning:
+
+nltk means natural language toolkit and corpus is used for the body of the text 
+from nltk.stem.porter import PorterStemmer this is used to perform when we give a sentance then it will remove the prefix and the sufix of the sentance and will returns the root word of the sentance
+from sklearn.feature_extraction.text import TfidfVectorizer  it is used to convert the text into feauture vector 
+stopwords are nothing but the words which are not very much used
+stemming is a process of reducing a word to its root word by removing its prefix word
+and postfix word like actor,acting,actress etc but the root word is act
+computer cant able to understand the text so we have to convert the text into some meaningfull numbers so that
+we will use TfidfVectorizer to convert them into meaningfull numbers 
